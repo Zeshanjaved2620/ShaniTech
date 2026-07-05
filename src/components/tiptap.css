@@ -1,0 +1,84 @@
+.editor {
+  border: 1px solid #2b2b2b;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #111;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px;
+  background: #1b1b1b;
+  border-bottom: 1px solid #2b2b2b;
+}
+
+.toolbar button {
+  border: none;
+  background: #2a2a2a;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.toolbar button:hover {
+  background: #59E8C4;
+  color: black;
+}
+
+.ProseMirror {
+  min-height: 450px;
+  padding: 20px;
+  color: white;
+  outline: none;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.ProseMirror h1 {
+  font-size: 38px;
+  margin: 25px 0;
+}
+
+.ProseMirror h2 {
+  font-size: 30px;
+  margin: 20px 0;
+}
+
+.ProseMirror p {
+  margin: 15px 0;
+}
+
+.ProseMirror ul {
+  padding-left: 25px;
+}
+
+.ProseMirror img {
+  width: 100%;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.ProseMirror blockquote {
+  border-left: 4px solid #59E8C4;
+  padding-left: 15px;
+  color: #ccc;
+  margin: 20px 0;
+}
+
+.ProseMirror code {
+  background: #222;
+  padding: 3px 6px;
+  border-radius: 5px;
+}
+
+.ProseMirror pre {
+  background: #1b1b1b;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
